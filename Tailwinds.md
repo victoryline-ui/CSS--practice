@@ -30,3 +30,10 @@ suggest ng ai hindi ko ginawa ang 4
 -=----------------------------------11-22-2026----------------------
 tamang practice lang tamang gawa and recap for tailwind
 
+------------------------------------12-1-2026-------------------
+<img width="483" height="485" alt="image" src="https://github.com/user-attachments/assets/548988b8-84a9-438b-8abd-dc01103a3d10" />
+<img width="501" height="368" alt="image" src="https://github.com/user-attachments/assets/8c9a58c6-55e4-44d4-9b69-2f03e11b48e6" />
+<img width="516" height="332" alt="image" src="https://github.com/user-attachments/assets/ea797eb3-57d5-4414-b55b-1f67adc0d335" />
+<img width="505" height="291" alt="image" src="https://github.com/user-attachments/assets/440c4673-d80a-490c-9b8a-49238575c63d" />
+<img width="562" height="391" alt="image" src="https://github.com/user-attachments/assets/48f32428-a8c4-448c-bd1d-7f981a121c40" />
+
